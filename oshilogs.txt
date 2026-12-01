@@ -12,57 +12,41 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Varita =====
-[1]Varita      |14:39:58 | 30-11-2026| login OK @varitayusrima | score=3630 rank=2189
-[1]Varita      |14:39:58 | 30-11-2026| serverTime=2026-11-30T14:39:58.000Z local=2026-11-30T14:39:58.560Z
+[1]Varita      |22:01:01 | 01-12-2026| login OK @varitayusrima | score=3760 rank=2125
+[1]Varita      |22:01:01 | 01-12-2026| serverTime=2026-12-01T22:01:00.000Z local=2026-12-01T22:01:01.302Z
 --> [1]Varita menjalankan: Claim Daily
-[1]Varita      |14:40:00 | 30-11-2026| daily: OK +10 poin score=3640
---> [1]Varita menjalankan: Auto All Tasks (12 pending)
-[1]Varita      |14:40:01 | 30-11-2026| [1/12] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127411746628731257
-[1]Varita      |14:40:01 | 30-11-2026| delay 10s...
-[1]Varita      |14:40:13 | 30-11-2026| [2/12] 8ce4ff00 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127412125085688200
-[1]Varita      |14:40:13 | 30-11-2026| delay 10s...
-[1]Varita      |14:40:24 | 30-11-2026| [3/12] dff7095a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127412124591366476
-[1]Varita      |14:40:24 | 30-11-2026| delay 10s...
-[1]Varita      |14:40:35 | 30-11-2026| [4/12] 149030a6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127412063296787739
-[1]Varita      |14:40:35 | 30-11-2026| delay 10s...
-[1]Varita      |14:40:47 | 30-11-2026| [5/12] 4a2c2fc4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127411930736262258
-[1]Varita      |14:40:47 | 30-11-2026| delay 10s...
-[1]Varita      |14:40:58 | 30-11-2026| [6/12] 1b6a1e76 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127412275975147097
-[1]Varita      |14:40:58 | 30-11-2026| delay 10s...
-[1]Varita      |14:41:10 | 30-11-2026| [7/12] 435444af (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127412320994465863
-[1]Varita      |14:41:10 | 30-11-2026| delay 10s...
-[1]Varita      |14:41:21 | 30-11-2026| [8/12] b894c6c0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127412192173241673
-[1]Varita      |14:41:21 | 30-11-2026| delay 10s...
-[1]Varita      |14:41:32 | 30-11-2026| [9/12] a77eaf84 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127412172716549156
-[1]Varita      |14:41:32 | 30-11-2026| delay 10s...
-[1]Varita      |14:41:44 | 30-11-2026| [10/12] 2331b263 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127412387874272014
-[1]Varita      |14:41:44 | 30-11-2026| delay 10s...
-[1]Varita      |14:41:55 | 30-11-2026| [11/12] 1a6f7aeb (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127412351893386157
-[1]Varita      |14:41:55 | 30-11-2026| delay 10s...
-[1]Varita      |14:42:07 | 30-11-2026| [12/12] 87e50581 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212738051470126 | proof=https://x.com/varitayusrima/status/2127412235536855909
-[1]Varita      |14:42:07 | 30-11-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Varita      |14:42:08 | 30-11-2026| [1/1] 4a551cbc (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"4a551cbc-143a-439f-befb-3e759b65a05e","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127380514701263 | proof=https://x.com/varitayusrima/status/2127412376671001388
+[1]Varita      |22:01:02 | 01-12-2026| daily: OK +10 poin score=3770
+--> [1]Varita menjalankan: Auto All Tasks (4 pending)
+[1]Varita      |22:01:03 | 01-12-2026| [1/4] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/varitayusrima/status/2127885358749563572
+[1]Varita      |22:01:03 | 01-12-2026| delay 10s...
+[1]Varita      |22:01:15 | 01-12-2026| [2/4] 826c8d44 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/varitayusrima/status/2127885330362914251
+[1]Varita      |22:01:15 | 01-12-2026| delay 10s...
+[1]Varita      |22:01:26 | 01-12-2026| [3/4] 72965619 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/varitayusrima/status/2127885245055064887
+[1]Varita      |22:01:26 | 01-12-2026| delay 10s...
+[1]Varita      |22:01:39 | 01-12-2026| [4/4] 8d0673cc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"212770060208830 | proof=https://x.com/varitayusrima/status/2127885271748385605
+[1]Varita      |22:01:39 | 01-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Varita      |22:01:40 | 01-12-2026| [1/1] 11cf68b8 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"11cf68b8-394e-4194-adb7-46365ff4b5f5","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2127700602088309 | proof=https://x.com/varitayusrima/status/2127885347558180787
 --> [1]Varita menjalankan: Watch Anime
-[1]Varita      |14:42:08 | 30-11-2026| watch: semua video sudah completed
+[1]Varita      |22:01:40 | 01-12-2026| watch: semua video sudah completed
 --> [1]Varita menjalankan: Read Article
-[1]Varita      |14:42:09 | 30-11-2026| news: 35/35 artikel selesai dibaca
-[1]Varita      |14:42:10 | 30-11-2026| mint eligibility: {"userId":"2010511650642890752","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@varitayusrima","status":"submitted","revision":"9b5e4c28-8e1b-4040-b8dc-5dfadc47
-[1]Varita      |14:42:10 | 30-11-2026| news: semua artikel sudah dibaca
+[1]Varita      |22:01:42 | 01-12-2026| news: 35/35 artikel selesai dibaca
+[1]Varita      |22:01:43 | 01-12-2026| mint eligibility: {"userId":"2010511650642890752","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@varitayusrima","status":"submitted","revision":"9b5e4c28-8e1b-4040-b8dc-5dfadc47
+[1]Varita      |22:01:43 | 01-12-2026| news: semua artikel sudah dibaca
 --> [1]Varita menjalankan: Quiz Anime
 --> [1]Varita menjalankan: Music Missions (realtime, bisa lama!)
-[1]Varita      |14:42:11 | 30-11-2026| music: kedua misi sudah tercapai, stop
-[1]Varita      |14:42:11 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Varita      |14:42:11 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Varita      |14:42:11 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Varita      |22:01:45 | 01-12-2026| music: kedua misi sudah tercapai, stop
+[1]Varita      |22:01:45 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Varita      |22:01:45 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Varita      |22:01:45 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Varita menjalankan: Claim Missions
-[1]Varita      |14:42:12 | 30-11-2026| mission music-listens-10: sudah diklaim
-[1]Varita      |14:42:12 | 30-11-2026| mission music-minutes-30: sudah diklaim
-[1]Varita      |14:42:12 | 30-11-2026| mission anime-completed-3: sudah diklaim
+[1]Varita      |22:01:45 | 01-12-2026| mission music-listens-10: sudah diklaim
+[1]Varita      |22:01:45 | 01-12-2026| mission music-minutes-30: sudah diklaim
+[1]Varita      |22:01:45 | 01-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Varita menjalankan: Check Eligibility
 
 --- eligibility [1]Varita ---
-  @varitayusrima | score=3630 rank=2189
-  tasks    [########------------] 8/20
+  @varitayusrima | score=3760 rank=2125
+  tasks    [################----] 18/22
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -73,17 +57,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Varita menjalankan: Read Manga
-[1]Varita      |14:42:14 | 30-11-2026| manga: 0/13 chapter belum completed
+[1]Varita      |22:01:48 | 01-12-2026| manga: 0/13 chapter belum completed
 --> [1]Varita menjalankan: Get Gift
-[1]Varita      |14:42:16 | 30-11-2026| gift: 3/12 belum diterima
-[1]Varita      |14:42:17 | 30-11-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Varita      |14:42:19 | 30-11-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Varita      |14:42:22 | 30-11-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Varita      |22:01:49 | 01-12-2026| gift: 3/12 belum diterima
+[1]Varita      |22:01:50 | 01-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Varita      |22:01:53 | 01-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Varita      |22:01:55 | 01-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Varita menjalankan: Setup Profile
-[1]Varita      |14:42:24 | 30-11-2026| profile: bio="https://x.com/varitayusrima" fav=amato rewardAt=1791695020
-[1]Varita      |14:42:24 | 30-11-2026| profile: bonus sudah diklaim, skip
+[1]Varita      |22:01:58 | 01-12-2026| profile: bio="https://x.com/varitayusrima" fav=amato rewardAt=1791695020
+[1]Varita      |22:01:58 | 01-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Varita menjalankan: Bind Wallet
-[1]Varita      |14:42:25 | 30-11-2026| wallet: sudah terikat 2tB2hVsHyR... (solana)
+[1]Varita      |22:01:58 | 01-12-2026| wallet: sudah terikat 2tB2hVsHyR... (solana)
 
 == RINGKASAN ==
-- Varita: daily=claimed | tasks OK 13/13 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Varita: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
