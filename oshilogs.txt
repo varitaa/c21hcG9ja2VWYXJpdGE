@@ -12,38 +12,38 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Varita =====
-[1]Varita      |06:56:32 | 24-12-2026| login OK @varitayusrima | score=4820 rank=943
-[1]Varita      |06:56:32 | 24-12-2026| serverTime=2026-12-24T06:56:32.000Z local=2026-12-24T06:56:32.662Z
+[1]Varita      |07:16:27 | 25-12-2026| login OK @varitayusrima | score=4860 rank=925
+[1]Varita      |07:16:27 | 25-12-2026| serverTime=2026-12-25T07:16:26.000Z local=2026-12-25T07:16:27.482Z
 --> [1]Varita menjalankan: Claim Daily
-[1]Varita      |06:56:33 | 24-12-2026| daily: OK +10 poin score=4830
+[1]Varita      |07:16:28 | 25-12-2026| daily: OK +10 poin score=4870
 --> [1]Varita menjalankan: Auto All Tasks (3 pending)
-[1]Varita      |06:56:35 | 24-12-2026| [1/3] 7cdf52d4 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"7cdf52d4-c159-4d31-8331-36575f3eda87","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213591676023911 | proof=https://x.com/varitayusrima/status/2135992498921183148
-[1]Varita      |06:56:35 | 24-12-2026| delay 10s...
-[1]Varita      |06:56:46 | 24-12-2026| [2/3] 03667609 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"7cdf52d4-c159-4d31-8331-36575f3eda87","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213591676023911 | proof=https://x.com/varitayusrima/status/2135992525540077170
-[1]Varita      |06:56:46 | 24-12-2026| delay 10s...
-[1]Varita      |06:56:57 | 24-12-2026| [3/3] 691a512b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"7cdf52d4-c159-4d31-8331-36575f3eda87","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213591676023911 | proof=https://x.com/varitayusrima/status/2135992820099800601
-[1]Varita      |06:56:57 | 24-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Varita      |06:56:59 | 24-12-2026| [1/1] 7cdf52d4 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"7cdf52d4-c159-4d31-8331-36575f3eda87","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2135916760239112 | proof=https://x.com/varitayusrima/status/2135992695248037919
+[1]Varita      |07:16:30 | 25-12-2026| [1/3] b7621dd0 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b7621dd0-bade-4cfe-b746-9b38bfcbd42f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213631606489215 | proof=https://x.com/varitayusrima/status/2136360042758224163
+[1]Varita      |07:16:30 | 25-12-2026| delay 10s...
+[1]Varita      |07:16:42 | 25-12-2026| [2/3] ba340aa4 (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b7621dd0-bade-4cfe-b746-9b38bfcbd42f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213631606489215
+[1]Varita      |07:16:42 | 25-12-2026| delay 10s...
+[1]Varita      |07:16:53 | 25-12-2026| [3/3] 7f30de5a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"b7621dd0-bade-4cfe-b746-9b38bfcbd42f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213631606489215 | proof=https://x.com/varitayusrima/status/2136360237428521814
+[1]Varita      |07:16:53 | 25-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Varita      |07:16:55 | 25-12-2026| [1/1] b7621dd0 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"b7621dd0-bade-4cfe-b746-9b38bfcbd42f","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2136316064892153 | proof=https://x.com/varitayusrima/status/2136360189517506901
 --> [1]Varita menjalankan: Watch Anime
-[1]Varita      |06:56:59 | 24-12-2026| watch: semua video sudah completed
+[1]Varita      |07:16:55 | 25-12-2026| watch: semua video sudah completed
 --> [1]Varita menjalankan: Read Article
-[1]Varita      |06:57:00 | 24-12-2026| news: 38/38 artikel selesai dibaca
-[1]Varita      |06:57:01 | 24-12-2026| mint eligibility: {"userId":"2010511650642890752","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@varitayusrima","status":"submitted","revision":"9b5e4c28-8e1b-4040-b8dc-5dfadc47
-[1]Varita      |06:57:01 | 24-12-2026| news: semua artikel sudah dibaca
+[1]Varita      |07:16:56 | 25-12-2026| news: 38/38 artikel selesai dibaca
+[1]Varita      |07:16:57 | 25-12-2026| mint eligibility: {"userId":"2010511650642890752","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@varitayusrima","status":"submitted","revision":"9b5e4c28-8e1b-4040-b8dc-5dfadc47
+[1]Varita      |07:16:57 | 25-12-2026| news: semua artikel sudah dibaca
 --> [1]Varita menjalankan: Quiz Anime
 --> [1]Varita menjalankan: Music Missions (realtime, bisa lama!)
-[1]Varita      |06:57:02 | 24-12-2026| music: kedua misi sudah tercapai, stop
-[1]Varita      |06:57:02 | 24-12-2026| mission music-listens-10: sudah diklaim
-[1]Varita      |06:57:02 | 24-12-2026| mission music-minutes-30: sudah diklaim
-[1]Varita      |06:57:02 | 24-12-2026| mission anime-completed-3: sudah diklaim
+[1]Varita      |07:16:58 | 25-12-2026| music: kedua misi sudah tercapai, stop
+[1]Varita      |07:16:58 | 25-12-2026| mission music-listens-10: sudah diklaim
+[1]Varita      |07:16:58 | 25-12-2026| mission music-minutes-30: sudah diklaim
+[1]Varita      |07:16:58 | 25-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Varita menjalankan: Claim Missions
-[1]Varita      |06:57:02 | 24-12-2026| mission music-listens-10: sudah diklaim
-[1]Varita      |06:57:02 | 24-12-2026| mission music-minutes-30: sudah diklaim
-[1]Varita      |06:57:02 | 24-12-2026| mission anime-completed-3: sudah diklaim
+[1]Varita      |07:16:58 | 25-12-2026| mission music-listens-10: sudah diklaim
+[1]Varita      |07:16:58 | 25-12-2026| mission music-minutes-30: sudah diklaim
+[1]Varita      |07:16:58 | 25-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Varita menjalankan: Check Eligibility
 
 --- eligibility [1]Varita ---
-  @varitayusrima | score=4820 rank=943
+  @varitayusrima | score=4860 rank=925
   tasks    [########------------] 2/5
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
@@ -55,17 +55,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Varita menjalankan: Read Manga
-[1]Varita      |06:57:04 | 24-12-2026| manga: 0/13 chapter belum completed
+[1]Varita      |07:17:01 | 25-12-2026| manga: 0/13 chapter belum completed
 --> [1]Varita menjalankan: Get Gift
-[1]Varita      |06:57:06 | 24-12-2026| gift: 3/12 belum diterima
-[1]Varita      |06:57:06 | 24-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Varita      |06:57:09 | 24-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Varita      |06:57:11 | 24-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Varita      |07:17:03 | 25-12-2026| gift: 3/12 belum diterima
+[1]Varita      |07:17:03 | 25-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Varita      |07:17:06 | 25-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Varita      |07:17:08 | 25-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Varita menjalankan: Setup Profile
-[1]Varita      |06:57:13 | 24-12-2026| profile: bio="https://x.com/varitayusrima" fav=amato rewardAt=1791695020
-[1]Varita      |06:57:13 | 24-12-2026| profile: bonus sudah diklaim, skip
+[1]Varita      |07:17:11 | 25-12-2026| profile: bio="https://x.com/varitayusrima" fav=amato rewardAt=1791695020
+[1]Varita      |07:17:11 | 25-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Varita menjalankan: Bind Wallet
-[1]Varita      |06:57:14 | 24-12-2026| wallet: sudah terikat 2tB2hVsHyR... (solana)
+[1]Varita      |07:17:11 | 25-12-2026| wallet: sudah terikat 2tB2hVsHyR... (solana)
 
 == RINGKASAN ==
 - Varita: daily=claimed | tasks OK 4/4 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
